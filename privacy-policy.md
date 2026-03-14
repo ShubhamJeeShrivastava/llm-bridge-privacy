@@ -1,4 +1,4 @@
-# Privacy Policy — LLM Context Bridge
+## Privacy Policy — LLM Context Bridge
 
 Last updated: March 2026
 
